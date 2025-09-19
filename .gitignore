@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual env
+venv/
+.env
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Pytest
+.pytest_cache/
+
+# Chroma persistence
+chroma_db/
